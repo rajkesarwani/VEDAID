@@ -1,11 +1,25 @@
 import React from 'react'
-import Video from './components/Homepage/Video.jsx'
+import Video from '../components/Homepage/Video.jsx';
+import Loginsign from '../components/Homepage/loginsign.jsx';
+
+
 export default function Homepage() {
   return (
-    <div className='text-white'>Homepage
-   <div><Video/></div> 
+    <div >
+      <div className='h-screen w-screen fixed'>
+        <Video/>
+      </div>
+      <div className='h-screen w-screeen relative pt-[21rem] opacity-50'>
+        <Loginsign/>
+
+      </div>
+      
+    
+    
+    
+  
     
     </div>
 
   )
-}
+} 
